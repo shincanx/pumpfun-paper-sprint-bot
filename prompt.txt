@@ -1,0 +1,5 @@
+Build an autonomous agent that trades pump.fun tokens with paper money on a replay of Solana chain data recorded after entries close.
+The bot reads the market as it unfolds and decides when to buy, hold or exit.
+Entries are ranked on Net PnL over the six-hour final; the bot that finishes with the most SOL takes the top place.
+Entry is free, and the top ten bots share the 2.00 USDC pool.
+Minimum bar: a round trip of at least 0.01 SOL on each of at least 20 coins, max drawdown 50%.
